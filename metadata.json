@@ -1,0 +1,5 @@
+{
+  "name": "VisionSentinel AI",
+  "description": "An advanced AI-powered security dashboard for license plate and facial recognition using Gemini 3 Flash.",
+  "requestFramePermissions": []
+}
